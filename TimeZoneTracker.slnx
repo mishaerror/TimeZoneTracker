@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="TimeZoneTracker.csproj" />
+  <Project Path="TimeZoneTracker.Tests/TimeZoneTracker.Tests.csproj" />
+</Solution>

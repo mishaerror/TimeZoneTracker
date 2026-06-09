@@ -1,0 +1,24 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <!-- Modified by AI on 06/09/2026. Edit #1. Exclude test project subfolder from main project glob. -->
+  <ItemGroup>
+    <Compile Remove="TimeZoneTracker.Tests\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include=".agent-os\specs\2026-06-09-employee-timezone-tracker\spec-lite.md" />
+    <None Include=".agent-os\specs\2026-06-09-employee-timezone-tracker\spec.md" />
+    <None Include=".agent-os\specs\2026-06-09-employee-timezone-tracker\sub-specs\technical-spec.md" />
+    <None Include=".agent-os\specs\2026-06-09-employee-timezone-tracker\tasks.md" />
+    <None Include=".github\copilot-instructions.md" />
+  </ItemGroup>
+
+</Project>
